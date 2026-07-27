@@ -150,11 +150,13 @@ main {
 footer {
     background-color: #1f1f1f;
     padding: 50px 20px 45px;
+    
 
     * {
         color: #fff;
     }
     div {
+
         .social {
             margin-bottom: 40px;
             nav{
@@ -210,7 +212,29 @@ footer {
                 }
             } 
         }
+        .contact {
+            margin-bottom: 40px;
 
+            h2 {
+                font-size: 18px;
+                font-weight: 600;
+                margin-bottom: 10px;
+            }
+            p {
+                font-size: 14px;
+                line-height: 22px;
+                letter-spacing: .25px;
+                width: 307px;
+                margin-bottom: 30px;
+            }
+        }
+
+    }
+    hr{
+        align-items: center;
+    }
+    small{
+        align-items: center;
     }
     
 }
